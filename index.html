@@ -641,6 +641,14 @@ footer ul{display:grid;gap:10px}
 .endcta p{font-size:17px;color:var(--ink-2)}
 .dark .endcta p{color:rgba(255,255,255,.8)}
 
+/* partnership lockup: PSA's approved white logo, unaltered (psasecurity.com/psa-branding-assets) */
+.lockup{display:flex;align-items:center;gap:18px;letter-spacing:0;margin-bottom:26px}
+.lockup::before{display:none}
+.lockup img{width:180px;height:auto}
+.lockup i{width:1px;height:36px;background:rgba(255,255,255,.35)}
+.lockup b{font:600 18px/1.2 var(--sans);color:#fff}
+@media (max-width:760px){.lockup{gap:14px}.lockup img{width:148px}.lockup b{font-size:16px}}
+
 /* who we are */
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(40px,6vw,88px);align-items:start}
 .about .team{margin-top:40px;box-shadow:0 30px 60px -40px rgba(0,0,0,.5)}
@@ -865,7 +873,7 @@ footer .lk-row,footer .lk-links{color:rgba(255,255,255,.72)}
   </svg>
   <div class="wrap hgrid">
     <div class="hcopy">
-      <p class="prog">i3 INTERNATIONAL<span>|</span>PSA TECHNOLOGY PARTNER</p>
+      <div class="prog lockup"><img src="assets/logos/psa-logo-white.png" alt="PSA" width="1200" height="243"><i aria-hidden="true"></i><b>Technology Partner</b></div>
       <h1 id="h1">PSA members,<br> <span class="u">meet i3.</span></h1>
       <p class="lede">We make AI video that works with the cameras your customers already own. As a new PSA Technology Partner, we want to help integrators like you turn finished installs into monthly revenue.</p>
       <div class="hcta" id="start">
