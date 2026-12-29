@@ -1,0 +1,21 @@
+{
+  "brand": "i3",
+  "host": "GitHub, Inc.",
+  "collects": [
+    "first name",
+    "email address",
+    "company name",
+    "phone number",
+    "what you would like to do",
+    "your answers to the AI readiness check"
+  ],
+  "theme": {
+    "accent": "#00588F",
+    "ink": "#002447",
+    "font": "'GitLab Sans', 'Helvetica Neue', Arial, sans-serif"
+  },
+  "french": {
+    "what you would like to do": "ce que vous souhaitez faire",
+    "your answers to the AI readiness check": "vos réponses à l'évaluation de préparation à l'IA"
+  }
+}
